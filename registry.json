@@ -1,0 +1,8 @@
+{
+  "name": "liapf-upload-image",
+  "description": "",
+  "tag": "liapf-upload-image",
+  "files": ["liapf-upload-image.js", "liapf-upload-image.css"],
+  "channels": [],
+  "dependencies": []
+}
